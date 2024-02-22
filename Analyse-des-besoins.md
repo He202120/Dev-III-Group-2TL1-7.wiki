@@ -18,7 +18,7 @@
  
 ## 1.1 Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
+Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Watteren.  
 
 ## 1.2 Contacts avec le client
 
