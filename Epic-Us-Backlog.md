@@ -27,6 +27,8 @@ Rajouter le : 22/02/2024
 ### Description
 Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autres) du club, on parle ici par exemple d'un accès à toutes informations qui aurait une importance pour le club. On doit pouvoir modifier, afficher et planifier les cadres lié aux joueurs ainsi qu'attribuer des status en fonction des circonstances.
 
+***
+
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
 
 # 3. User Stories
@@ -90,14 +92,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 |Révision|Tests nécessaires ou en cours, on peut le définir comme disponible si nécessaire|
 |En prêt|Joueur non-présent dans le cadre du club pour le moment|
 
-`Informations des joueurs`
-> En tant que client, j'aimerai pouvoir modifié les données lié aux joueurs (et autres si nécessaires) via l'interface des profils.
-
-```
-1. Modifier toutes informations physiologique (âge, poids, tailles, etc.)
-2. Modifier toutes informations statistiques (Buts par match, passes total, nombre de match joué, postes, etc.)
-3. Modifier le status du joueur (voir les status ci-dessous)
-```
+***
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
