@@ -19,7 +19,7 @@ Zanmo.W | zawil-10 | [Lien US] | [Lien US]
 
 * Backend : Express
 * Frontend : React
-* Base de donnée : MongoDb
+* Base de données : MongoDb
 
 ## Site du projet
 
