@@ -17,9 +17,9 @@ Zanmo.W | zawil-10 | [Lien US] | [Lien US]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : Express
+* Frontend : React
+* Base de donnée : MongoDb
 
 ## Site du projet
 
