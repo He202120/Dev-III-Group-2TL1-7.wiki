@@ -31,7 +31,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|  18/02/2024  |Les fonctionnalités du site| il valide nos idées proposées|
+|  18/02/2024  | Les fonctionnalités du site | il valide nos idées proposées |
 |              |                       |                    |
 |              |                       |                    |
 
