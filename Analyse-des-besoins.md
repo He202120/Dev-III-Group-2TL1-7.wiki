@@ -18,7 +18,7 @@
  
 ## 1.1 Présentation du client 
 
-Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Watteren.  
+Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Watteren. Il s'occupe de la gestion du club (matériel, infrastucture, etc) mais aussi de la composition des équipes.
 
 ## 1.2 Contacts avec le client
 
