@@ -114,7 +114,7 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 
 ### 3. USER STORY
 #### liste des compositions
-> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des compositions du club et pouvoir modifier, supprimer et ajouter une composition.
+> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante des compositions du club et pouvoir modifier, supprimer et ajouter une composition.
 
 
 * [ ] Afficher une liste déroulante des compositions.
@@ -124,7 +124,7 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 * [ ] Lors du clique la compositions s'affiche directement.
 
 #### liste des formations
-> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des formations et pouvoir modifier, supprimer et ajouter une composition.
+> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante des formations et pouvoir modifier, supprimer et ajouter une composition.
 
 
 * [ ] Afficher une liste déroulante des formations.
@@ -132,12 +132,11 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 * [ ] Ajouter, modifier et supprimer des formations.
 * [ ] Lors du clique les cases de la formation s'affiche directement.
 
-#### liste des formations
-> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des formations et pouvoir modifier, supprimer et ajouter une composition.
+#### liste des joueurs 
+> En tant que client, j'aimerai pouvoir afficher la liste des joueurs qui sont sélectionné. Ainsi qu'une petite carte avec quelques informations sur ces statistiques et de pouvoir les disposer à l'aide d'un drag and drop sur le terrain des composition.
 
-
-* [ ] Afficher une liste déroulante des formations.
-* [ ] Pouvoir interagir (sélectionner) avec les formations.
+* [ ] Afficher une carte pour le joueur avec quelques statistiques.
+* [ ] Pouvoir interagir (drag and drop) avec les cartes des joueurs.
 * [ ] Ajouter, modifier et supprimer des formations.
 * [ ] Lors du clique les cases de la formation s'affiche directement.
 
