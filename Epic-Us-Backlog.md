@@ -103,15 +103,15 @@ _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stori
 Rédiger par : Charlier Martin
 
 Rajouter le : 25/02/2024
-## 1. DESCRIPTION
+### 1. DESCRIPTION
 
-## 2. MAQUETTES
+### 2. MAQUETTES
 
-## 3. CRITERES DE VALIDATION
+### 3. CRITERES DE VALIDATION
 
-## 4. INFOS TECHNIQUES et LIENS
+### 4. INFOS TECHNIQUES et LIENS
 
-## (5. LISTE TACHES TECHNIQUES [si petites US, sinon diviser avec d'autres issues] )
+### (5. LISTE TACHES TECHNIQUES [si petites US, sinon diviser avec d'autres issues] )
 
 Pour rappel, une US analysée comporte :
 - un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
