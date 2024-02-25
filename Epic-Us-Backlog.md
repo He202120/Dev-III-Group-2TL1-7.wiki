@@ -119,8 +119,27 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 
 * [ ] Afficher une liste déroulante des compositions.
 * [ ] Trier la liste avec la composition la plus récente.
-* [ ] Pouvoir interagir (drag and drop) avec les compositions.
-* [ ] Ajouter, modifier et supprimer des compositions
+* [ ] Pouvoir interagir (sélectionner) avec les compositions.
+* [ ] Ajouter, modifier et supprimer des compositions.
+* [ ] Lors du clique la compositions s'affiche directement.
+
+#### liste des formations
+> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des formations et pouvoir modifier, supprimer et ajouter une composition.
+
+
+* [ ] Afficher une liste déroulante des formations.
+* [ ] Pouvoir interagir (sélectionner) avec les formations.
+* [ ] Ajouter, modifier et supprimer des formations.
+* [ ] Lors du clique les cases de la formation s'affiche directement.
+
+#### liste des formations
+> En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des formations et pouvoir modifier, supprimer et ajouter une composition.
+
+
+* [ ] Afficher une liste déroulante des formations.
+* [ ] Pouvoir interagir (sélectionner) avec les formations.
+* [ ] Ajouter, modifier et supprimer des formations.
+* [ ] Lors du clique les cases de la formation s'affiche directement.
 
 
 ### 4. INFOS TECHNIQUES et LIENS
