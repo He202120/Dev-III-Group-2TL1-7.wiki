@@ -111,7 +111,8 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 ### 2. MAQUETTES
 ![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/54429b1c-5689-42ed-a402-0cd022db5ed0)
 
-### 3. CRITERES DE VALIDATION
+### 3. USER STORY
+
 
 ### 4. INFOS TECHNIQUES et LIENS
 
