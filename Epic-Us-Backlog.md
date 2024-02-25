@@ -97,9 +97,9 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
 
-# Epic-02
+# EPIC-02
 ## Composition des équipes 
-### Informations 
+### INFORMATIONS 
 Rédiger par : Charlier Martin
 
 Rajouter le : 25/02/2024
