@@ -103,8 +103,10 @@ _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stori
 ## Composition des équipes 
 ### INFORMATIONS 
 Rédiger par : Charlier Martin
-
 Rajouter le : 25/02/2024
+
+***
+
 ### 1. DESCRIPTION
 Notre client souhaiterait avoir une interface lui permettant d'établir, supprimer et modifier des compositions d'équipe afin de mieux prévoir les plans de jeux lors des matches compétitifs. On doit être capable d'avoir une liste des joueurs sélectionnés, une liste avec des formations (4-4-2, etc.), pouvoir rajouter modifier ou supprimer des formations.  
 
