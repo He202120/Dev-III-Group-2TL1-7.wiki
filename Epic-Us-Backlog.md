@@ -137,8 +137,8 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 
 * [ ] Afficher une carte pour le joueur avec quelques statistiques.
 * [ ] Pouvoir interagir (drag and drop) avec les cartes des joueurs.
-* [ ] Ajouter, modifier et supprimer des formations.
-* [ ] Lors du clique les cases de la formation s'affiche directement.
+* [ ] La liste contient uniquement les joueurs sélectionnés.
+* [ ] Respecter le rôle des joueurs (pas de défenseur au gardien).
 
 
 ### 4. INFOS TECHNIQUES et LIENS
