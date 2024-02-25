@@ -112,15 +112,15 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 ![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/54429b1c-5689-42ed-a402-0cd022db5ed0)
 
 ### 3. USER STORY
-* [ ] liste des compositions
+#### liste des compositions
 > En tant que client, j'aimerai pouvoir afficher dans une liste déroulante la liste des compositions du club et pouvoir modifier, supprimer et ajouter une composition.
 
-```
+
 * [ ] Afficher une liste déroulante des compositions.
 * [ ] Trier la liste avec la composition la plus récente.
 * [ ] Pouvoir interagir (drag and drop) avec les compositions.
 * [ ] Ajouter, modifier et supprimer des compositions
-```
+
 
 ### 4. INFOS TECHNIQUES et LIENS
 
