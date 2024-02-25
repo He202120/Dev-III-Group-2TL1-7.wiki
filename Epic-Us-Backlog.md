@@ -109,6 +109,7 @@ Rajouter le : 25/02/2024
 Notre client souhaiterait avoir une interface lui permettant d'établir, supprimer et modifier des compositions d'équipe afin de mieux prévoir les plans de jeux lors des matches compétitif. On doit être capable d'avoir une liste des joueurs sélectionné, une liste avec des formations (4-4-2, etc), pouvoir rajouter modifier ou supprimer des formations.  
 
 ### 2. MAQUETTES
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/766d8f2a-16e9-4b2f-a016-2bba873112d7)
 
 ### 3. CRITERES DE VALIDATION
 
