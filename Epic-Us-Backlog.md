@@ -104,6 +104,7 @@ Rédiger par : Charlier Martin
 
 Rajouter le : 25/02/2024
 ### 1. DESCRIPTION
+Notre client souhaiterait avoir une interface lui permettant d'établir des compositions d'équipe afin de mieux prévoir les plans de jeux lors des matches compétitif.
 
 ### 2. MAQUETTES
 
