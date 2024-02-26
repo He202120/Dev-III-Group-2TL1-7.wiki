@@ -158,11 +158,12 @@ Fournir également avant d'implémenter :
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté   
 
+# Epic 3  
+
+# Epic : Gestion du Recrutement et Inscription des Joueurs  
 
 **NOM : Zanmo**      
 **PRENOM :  Wilfried**   
-
-# Epic : Gestion du Recrutement et Inscription des Joueurs
 
 ## Introduction
 la  gestion du recrutement et inscription des joueurs vise à créer un processus transparent et efficace pour permettre aux personnes intéressées de rejoindre le club. Cette fonctionnalité sera intégrée au site web du projet, offrant ainsi un accès facile et intuitif pour les futurs membres.
