@@ -17,7 +17,9 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-# 2. EPIC-01
+# 2.EPIC
+
+# EPIC-01
 ## Gestionnaire de joueurs
 ### Informations
 Rédiger par : Ciamala Kombe Greg
