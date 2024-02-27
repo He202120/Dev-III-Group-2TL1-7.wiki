@@ -17,7 +17,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-# 2. EPICs
+# 2. EPIC-01
 ## Gestionnaire de joueurs
 ### Informations
 Rédiger par : Ciamala Kombe Greg
@@ -29,11 +29,7 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 
 ***
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
-
-# 3. User Stories
-
-## Gestionnaire de joueurs
+## 3. User Stories
 `Tableau d'affichage (Primaire)`
 > En tant que client, j'aimerai pouvoir afficher dans un tableau la liste des joueurs du club, l'entraineur ainsi que leurs status afin de pouvoir rapidement m'informer sur eux.
 
