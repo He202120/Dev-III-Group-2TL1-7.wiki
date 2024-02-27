@@ -140,6 +140,12 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 * [ ] La liste contient uniquement les joueurs sélectionnés.
 * [ ] Respecter le rôle des joueurs (pas de défenseur au gardien).
 
+#### fonctionnalités supplémentaires
+> En tant que client, j'aimerai pouvoir avoit des fonctionnalités supplémentaires pour améliorer l'expérience utilisateur.
+
+* [ ] Un bouton pour avoir plus d'information sur un joueur.
+* [ ] Avoir des cases préconfigurées pour faciliter le drag and drop des joueurs.
+* [ ] Peut-être la possibilité de changer l'image de fond (terrain).
 
 ### 4. INFOS TECHNIQUES et LIENS
 
