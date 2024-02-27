@@ -29,6 +29,7 @@ Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il v
 
 ## Liens vers les outils
 
+* [Gestionnaire de joueurs](https://url_to_fill)
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
