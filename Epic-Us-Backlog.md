@@ -45,7 +45,7 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 > En tant que client, j'aimerai pouvoir afficher toutes les informations lié aux joueurs en cliquant sur son profil dans la liste d'affichage afin de pouvoir analyser en profondeur les données et caractéristiques d'un joueur pour prendre des décisions.
 
 ```
-1. Ouvrir une seconde page avec les informations du joueurs (boutons interactifs)
+1. Un bouton pour ouvrir le mode modifications dans une autre page
 2. Afficher des informations physiologiques
 3. Afficher différentes statistiques lié aux postes, prestations,...
 4. Afficher statistiques sur plusieurs formes (texte, graphe, etc.)
@@ -84,14 +84,15 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 ```
 
 `Informations à modifier (Secondaire)`
-> En tant que client, j'aimerai pouvoir modifié les données lié aux joueurs (et autres si nécessaires).
+> En tant que client, j'aimerai pouvoir modifié les données lié aux joueurs (et autres si nécessaires) en cas d'encodage érroné.
 
 ```
-1. Modifier toutes informations physiologique (âge, poids, tailles, etc.)
-2. Modifier toutes informations statistiques (Buts par match, passes total, nombre de match joué, postes, etc.)
-3. Pouvoir retirer un joueur de la liste d'affichage (Remit dans attente ou effacer complètement)
-4. Modifier le status du joueur (voir les status ci-dessous)
-5. Un système de confirmation pour toute actions (modifications ou suppressions)
+1. Une page de modification ouvert via l'interface d'information (Voir user Story primaire)
+2. Modifier toutes informations physiologique (âge, poids, tailles, etc.)
+3. Modifier toutes informations statistiques (Buts par match, passes total, nombre de match joué, postes, etc.)
+4. Pouvoir retirer un joueur de la liste d'affichage (Remit dans attente ou effacer complètement)
+5. Modifier le status du joueur (voir les status ci-dessous)
+6. Un système de confirmation pour toute actions (modifications ou suppressions)
 ```
 
 |Status|Description|
@@ -111,7 +112,7 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 * [ ] Les status doivent être mis à jour pour toute le site en cas de changement
 
 ## Maquette général
-
+![Untitled](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528653/4d762201-aeeb-48b9-8b8a-63b55930f26f)
 ***
 
 # EPIC-02
