@@ -183,3 +183,51 @@ Pour considérer cet épic comme terminé et pleinement fonctionnel, les critèr
 ##  Maquette Descriptive 
 
 ![image](https://github.com/zawil-10/dev-II/assets/104717728/8a01027b-bbea-439a-8a11-9c56b3a1cd65)
+
+***
+
+# EPIC-04
+## Gestion des événements du club de football
+### INFORMATIONS 
+Rédigé par : Dimitri Meeùs
+Date de rédaction : 27/02/2024
+
+### 1. DESCRIPTION
+Le club de football souhaite mettre en place une plateforme permettant de gérer les matchs, les sessions d'entraînement et les événements organisés par le club. Cette plateforme doit offrir la possibilité de consulter les événements à venir, de les modifier et de les supprimer selon les besoins.
+
+### 2. MAQUETTES
+
+### 3. USER STORIES
+
+#### Calendrier des matchs
+> En tant qu'utilisateur, je souhaite pouvoir consulter un calendrier des matchs pour connaître les dates, heures et lieux des matchs à venir.
+
+* [ ] Afficher un calendrier des matchs.
+* [ ] Trier les matchs par date croissante.
+* [ ] Permettre la consultation des détails d'un match en cliquant dessus.
+* [ ] Ajouter, modifier et supprimer des matchs.
+
+#### Calendrier des sessions d'entraînement
+> En tant qu'utilisateur, je souhaite pouvoir consulter un calendrier des sessions d'entraînement pour connaître les horaires et les lieux des entraînements à venir.
+
+* [ ] Afficher un calendrier des sessions d'entraînement.
+* [ ] Trier les sessions par date croissante.
+* [ ] Permettre la consultation des détails d'une session en cliquant dessus.
+* [ ] Ajouter, modifier et supprimer des sessions d'entraînement.
+
+#### Calendrier des événements du club
+> En tant qu'utilisateur, je souhaite pouvoir consulter un calendrier des événements organisés par le club (fêtes, tournois, réunions, etc.) pour prendre part aux activités extra-sportives.
+
+* [ ] Afficher un calendrier des événements du club.
+* [ ] Trier les événements par date croissante.
+* [ ] Permettre la consultation des détails d'un événement en cliquant dessus.
+* [ ] Ajouter, modifier et supprimer des événements organisés par le club.
+
+#### Fonctionnalités supplémentaires
+> En tant qu'utilisateur, je souhaite avoir des fonctionnalités supplémentaires pour améliorer mon expérience utilisateur.
+
+* [ ] Recevoir des notifications pour les événements à venir.
+* [ ] Pouvoir filtrer les événements par catégorie (matchs, entraînements, événements du club).
+* [ ] Exporter les événements du calendrier vers un calendrier personnel.
+
+
