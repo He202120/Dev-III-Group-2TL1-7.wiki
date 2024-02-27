@@ -112,6 +112,8 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 * [ ] Le tableau d'attente doit être interactif, l'on doit pouvoir y accepter ou refuser des personnes dans le club
 * [ ] Les status doivent être mis à jour pour toute le site en cas de changement
 
+## Maquette général
+
 ***
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
