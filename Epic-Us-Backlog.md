@@ -162,12 +162,12 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 
 ***
 
-# Epic 3  
+# Epic-03  
+## Gestion du Recrutement et Inscription des Joueurs  
+###Informations
+Rédigé par : Zanmo Wilfried     
 
-# Epic : Gestion du Recrutement et Inscription des Joueurs  
-
-**NOM : Zanmo**      
-**PRENOM :  Wilfried**   
+Rajouter le : 23/03/2024   
 
 ## Introduction
 la  gestion du recrutement et inscription des joueurs vise à créer un processus transparent et efficace pour permettre aux personnes intéressées de rejoindre le club. Cette fonctionnalité sera intégrée au site web du projet, offrant ainsi un accès facile et intuitif pour les futurs membres.
@@ -203,7 +203,7 @@ Pour considérer cet épic comme terminé et pleinement fonctionnel, les critèr
 ## Gestion des événements du club de football
 ### INFORMATIONS 
 Rédigé par : Dimitri Meeùs
-Date de rédaction : 27/02/2024
+Rajouter le : 27/02/2024
 
 ### 1. DESCRIPTION
 Le club de football souhaite mettre en place une plateforme permettant de gérer les matchs, les sessions d'entraînement et les événements organisés par le club. Cette plateforme doit offrir la possibilité de consulter les événements à venir, de les modifier et de les supprimer selon les besoins.
