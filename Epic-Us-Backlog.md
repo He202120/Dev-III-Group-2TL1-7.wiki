@@ -44,7 +44,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 ```
 
 `Informations visé d'un joueur`
-> En tant que client, j'aimerai pouvoir afficher toutes les informations lié aux joueurs en cliquant sur son profil dans la liste d'affichage afin de pouvoir analysé ses données plus en profondeurs.
+> En tant que client, j'aimerai pouvoir afficher toutes les informations lié aux joueurs en cliquant sur son profil dans la liste d'affichage afin de pouvoir analyser en profondeur les données et caractéristiques d'un joueur pour prendre des décisions.
 
 ```
 1. Afficher des informations physiologiques
@@ -55,7 +55,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 ```
 
 `Tests physiologiques`
-> En tant que client, j'aimerai pouvoir rajouter des joueurs aux gestionnaires via à des tests physiologiques.
+> En tant que client, j'aimerai pouvoir rajouter des joueurs aux gestionnaires via à des tests physiologiques afin de pouvoir déterminer si les joueurs voulant s'inscrire on un niveau suffisant pour rejoindre l'équipe.
 
 ```
 1. Lancer des tests physiologiques
@@ -65,12 +65,23 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 ```
 
 `Tableau d'attente`
-> En tant que client, j'aimerai avoir sur le côté, un tableau similaire avec l'affichage mais ce dernier ne sert qu'à retirer ou accepter les joueurs ayant passer les tests physiologiques.
+> En tant que client, j'aimerai avoir sur le côté, un tableau similaire avec l'affichage mais ce dernier ne sert qu'à retirer ou accepter les joueurs ayant passer les tests physiologiques. Cela permettra de mieux organiser la répartition des tâches ainsi que le suivi des joueurs s'inscrivant.
 
 ```
 1. Afficher la liste des joueurs ayant passer les tests physiologiques (voir US ci-dessus)
 2. Pouvoir refuser les tests et retirer le passage du joueur de la liste
 3. Pouvoir accepter les tests et ainsi rajouter le joueur à la liste d'affichage principale
+4. Un popup doit apparaitre après qu'une décision soit prise pour un joueur (voir user story ci-dessous)
+```
+
+`Message automatique`
+> En tant que manager d'équipe, j'aimerai pouvoir envoyé des message automatique à chaque joueurs en fonction d'une sélection proposé dans un pop up afin de pouvoir rapidement leur répondre à leur inscription et ainsi accélérer les processus de recrutement.
+
+```
+1. Afficher la liste des joueurs ayant passer les tests physiologiques (voir US ci-dessus)
+2. Pouvoir refuser les tests et retirer le passage du joueur de la liste
+3. Pouvoir accepter les tests et ainsi rajouter le joueur à la liste d'affichage principale
+4. Un popup doit apparaitre après qu'une décision soit prise pour un joueur (voir user story ci-dessous)
 ```
 
 `Informations à modifier`
