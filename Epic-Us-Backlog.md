@@ -166,7 +166,7 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 
 # Epic-03  
 ## Gestion du Recrutement et Inscription des Joueurs  
-###Informations
+### Informations
 Rédigé par : Zanmo Wilfried     
 
 Rajouter le : 23/03/2024   
