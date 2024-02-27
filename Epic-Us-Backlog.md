@@ -34,7 +34,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 # 3. User Stories
 
 ## Gestionnaire de joueurs
-`Tableau d'affichage`
+`Tableau d'affichage (Primaire)`
 > En tant que client, j'aimerai pouvoir afficher dans un tableau la liste des joueurs du club, l'entraineur ainsi que leurs status afin de pouvoir rapidement m'informer sur eux.
 
 ```
@@ -43,18 +43,19 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 3. Pouvoir interagir (clique) avec les profils
 ```
 
-`Informations visé d'un joueur`
+`Informations visé d'un joueur (Primaire)`
 > En tant que client, j'aimerai pouvoir afficher toutes les informations lié aux joueurs en cliquant sur son profil dans la liste d'affichage afin de pouvoir analyser en profondeur les données et caractéristiques d'un joueur pour prendre des décisions.
 
 ```
-1. Afficher des informations physiologiques
-2. Afficher différentes statistiques lié aux postes, prestations,...
-3. Afficher statistiques sur plusieurs formes (texte, graphe, etc.)
-4. Pouvoir filtrer les statistiques (sur une période, dans quel championnat, etc.)
-5. Afficher les données général du joueurs (Adresse, téléphone, mail, nationalité, etc.)
+1. Ouvrir une seconde page avec les informations du joueurs (boutons interactifs)
+2. Afficher des informations physiologiques
+3. Afficher différentes statistiques lié aux postes, prestations,...
+4. Afficher statistiques sur plusieurs formes (texte, graphe, etc.)
+5. Pouvoir filtrer les statistiques (sur une période, dans quel championnat, etc.)
+6. Afficher les données général du joueurs (Adresse, téléphone, mail, nationalité, etc.)
 ```
 
-`Tests physiologiques`
+`Tests physiologiques (Secondaire)`
 > En tant que client, j'aimerai pouvoir rajouter des joueurs aux gestionnaires via à des tests physiologiques afin de pouvoir déterminer si les joueurs voulant s'inscrire on un niveau suffisant pour rejoindre l'équipe.
 
 ```
@@ -64,7 +65,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 4. Pouvoir indiquer des données supplémentaire sur les demandes du joueurs (salaires, postes de jeu, Régime alimentaire, etc.)
 ```
 
-`Tableau d'attente`
+`Tableau d'attente (Secondaire)`
 > En tant que client, j'aimerai avoir sur le côté, un tableau similaire avec l'affichage mais ce dernier ne sert qu'à retirer ou accepter les joueurs ayant passer les tests physiologiques. Cela permettra de mieux organiser la répartition des tâches ainsi que le suivi des joueurs s'inscrivant.
 
 ```
@@ -74,17 +75,17 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 4. Un popup doit apparaitre après qu'une décision soit prise pour un joueur (voir user story ci-dessous)
 ```
 
-`Message automatique`
+`Message automatique (Tertiaire)`
 > En tant que manager d'équipe, j'aimerai pouvoir envoyé des message automatique à chaque joueurs en fonction d'une sélection proposé dans un pop up afin de pouvoir rapidement leur répondre à leur inscription et ainsi accélérer les processus de recrutement.
 
 ```
-1. Afficher la liste des joueurs ayant passer les tests physiologiques (voir US ci-dessus)
-2. Pouvoir refuser les tests et retirer le passage du joueur de la liste
-3. Pouvoir accepter les tests et ainsi rajouter le joueur à la liste d'affichage principale
-4. Un popup doit apparaitre après qu'une décision soit prise pour un joueur (voir user story ci-dessous)
+1. Afficher un pop up une fois une décision prise pour l'un des inscrit
+2. Une sélection de proposition pour leur acceptation ou refus doivent apparaitre sur le pop up.
+3. Un message est automatiquement créer en fonction des proposition sélectionnez (algorithme d'écriture fixe)
+4. Le message est envoyé comme par mail au joueur
 ```
 
-`Informations à modifier`
+`Informations à modifier (Secondaire)`
 > En tant que client, j'aimerai pouvoir modifié les données lié aux joueurs (et autres si nécessaires).
 
 ```
@@ -102,6 +103,14 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 |Blessé|Blessures présentes, restrictions sur les matchs pouvant être jouer en fonction du type de blessure|
 |Révision|Tests nécessaires ou en cours, on peut le définir comme disponible si nécessaire|
 |En prêt|Joueur non-présent dans le cadre du club pour le moment|
+
+## Critères d'acceptation
+* [ ] La page doit pouvoir afficher la liste des joueurs (+ autres) présent et en attentes, ainsi que leur status et quelques informations supplémentaire
+* [ ] Le tableau d'affichage doit être interactif, les cliques sur les profils doivent nous renseigné sur des informations supplémentaire
+* [ ] Un système de passage des joueurs via aux tests physiologiques doit être implémenter
+* [ ] On doit pouvoir modifier certaines données encodées ultérieurement
+* [ ] Le tableau d'attente doit être interactif, l'on doit pouvoir y accepter ou refuser des personnes dans le club
+* [ ] Les status doivent être mis à jour pour toute le site en cas de changement
 
 ***
 
