@@ -8,7 +8,7 @@
    - [Description du projet](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Analyse-des-besoins#Description-du-projet)
 
    [2.b Backlog (Utilisateurs, Epics, US)](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog)
-   - [Epic Greg](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#2-epics)
+   - [Epic Greg](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#2epics-01)
    - [Epic Martin](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-02)
    - [Epic Wilfried](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-03)
    - [Epic Dimitri](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-04)
