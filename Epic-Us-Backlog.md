@@ -112,11 +112,6 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 
 ***
 
-_Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
-
-***
-
 # EPIC-02
 ## Composition des équipes 
 ### INFORMATIONS 
