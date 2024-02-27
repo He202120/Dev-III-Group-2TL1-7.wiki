@@ -176,10 +176,12 @@ la  gestion du recrutement et inscription des joueurs vise à créer un processu
 
 ## Périmètre de l'épic
 Ce projet comprendra les fonctionnalités suivantes :
+```
 1. **Formulaire d'inscription :** Un formulaire en ligne sera mis en place pour que les nouveaux joueurs puissent soumettre leurs informations personnelles et sportives pour être considérés comme membres potentiels.
 2. **Processus de validation :** Un processus de validation sera intégré pour vérifier les informations soumises par les candidats et s'assurer qu'ils répondent aux critères d'admission du club.
 3. **Gestion des demandes :** Un tableau de bord administratif sera développé pour permettre aux responsables du club de gérer et suivre les demandes d'inscription.
 4. **Communication automatisée :** Des notifications automatiques seront envoyées aux candidats pour les informer de l'état de leur demande et des étapes à suivre.
+```
 
 ## Critères d'acceptation
 Pour considérer cet épic comme terminé et pleinement fonctionnel, les critères suivants doivent être respectés :
