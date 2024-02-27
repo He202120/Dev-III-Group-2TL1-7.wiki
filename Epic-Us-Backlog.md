@@ -209,6 +209,7 @@ Date de rédaction : 27/02/2024
 Le club de football souhaite mettre en place une plateforme permettant de gérer les matchs, les sessions d'entraînement et les événements organisés par le club. Cette plateforme doit offrir la possibilité de consulter les événements à venir, de les modifier et de les supprimer selon les besoins.
 
 ### 2. MAQUETTES
+![Untitledmaquette](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/5e9b5340-6d10-4721-b3e5-62a25c06298f)
 
 ### 3. USER STORIES
 
