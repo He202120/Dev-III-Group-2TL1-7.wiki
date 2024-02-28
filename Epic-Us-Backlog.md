@@ -198,7 +198,7 @@ Pour considérer cet épic comme terminé et pleinement fonctionnel, les critèr
 
 ##  Maquette Descriptive 
 
-![image](https://github.com/zawil-10/dev-II/assets/104717728/8a01027b-bbea-439a-8a11-9c56b3a1cd65)
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/d4b2591c-01d6-4a9b-9b02-c3d948af08cb)
 
 ***
 
