@@ -6,7 +6,7 @@
 
 # 1. Backend
 
-**[Technologies choisies avec justification]**
+**[Express]**
 
 ## 1.1 Justification du choix 
 
