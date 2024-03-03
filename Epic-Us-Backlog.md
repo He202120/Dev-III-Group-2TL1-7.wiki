@@ -163,6 +163,14 @@ Notre client souhaiterait avoir une interface lui permettant d'établir, supprim
 * [ ] Avoir des cases préconfigurées pour faciliter le drag and drop des joueurs.
 * [ ] Peut-être la possibilité de changer l'image de fond (terrain).
 
+## Critères d'acceptation
+* [ ] La page doit pouvoir afficher la liste des joueurs, ainsi que quelques informations supplémentaire.
+* [ ] Le tableau d'affichage doit être interactif, les cliques sur les profils doivent nous renseigné sur des informations supplémentaire.
+* [ ] La liste des formations sera déjà compléter avec un bon nombre de formation venant d'une api.
+* [ ] On doit pouvoir modifier certaines données encodées ultérieurement.
+* [ ] La liste des joueurs doit être celle des sélectionnés.
+* [ ] On doit pouvoir enregistrer une composition qui sera directement stocké dans la liste.
+
 ***
 
 # Epic-03  
