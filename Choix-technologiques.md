@@ -21,6 +21,7 @@
 
 * Jessica Clark (2022), Les 10 principaux frameworks backend. Consulté le 29 février 2024, à l'addresse https://blog.back4app.com/fr/frameworks-backend/
 * Danoweb (2022), Pourquoi utiliser Express comme framwork. Consulté le 29 février 2024, à l'addresse https://www.reddit.com/r/node/comments/uueesz/quelquun_peutil_expliquer_pourquoi_vous/fr/
+* Huzefa Chawre (2024), Top 10 Backend Frameworks in 2024. Consulté le 29 février 2024, à l'addresse https://www.turing.com/resources/backend-frameworks
 
 
 # 2. Backend : base de données
