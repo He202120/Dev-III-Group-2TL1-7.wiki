@@ -17,6 +17,11 @@
 - car notre projet est beaucoup plus orienté microservices alors que les autres framworks sont plus orientés MVC.  
 - car Node.js utilise le moteur JavaScript V8 de Google pour l’interprétation de Node.js. Le moteur facilite la transformation du code JavaScript en code machine et permet une mise en œuvre efficace du code. 
 
+## **Sources utilisées**
+
+Jessica Clark (2022), Les 10 principaux frameworks backend. Consulté le 29 février 2024, à l'addresse https://blog.back4app.com/fr/frameworks-backend/
+
+
 # 2. Backend : base de données
 
 **[Technologies choisies avec justification]**
