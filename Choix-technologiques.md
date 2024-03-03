@@ -14,8 +14,8 @@
 
 ### Nous avons choisi Express
 - car des frames work tel que Django, Rails, Laravel possèdent des paquets directement configurés donc nous évitons d’avoir une surcharge inutile dans notre code pour quelque chose que nous n’utiliserons jamais.
-- car notre projet est beaucoup plus orienté microservices alors que les autres framworks sont plus orientés MVC
-- 
+- car notre projet est beaucoup plus orienté microservices alors que les autres framworks sont plus orientés MVC.
+- car Node.js utilise le moteur JavaScript V8 de Google pour l’interprétation de Node.js. Le moteur facilite la transformation du code JavaScript en code machine et permet une mise en œuvre efficace du code. 
 
 # 2. Backend : base de données
 
