@@ -32,7 +32,7 @@
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
+**Nous avons choisi d'utiliser React en frontend parce que…**      
 
 ## 3.1 Justification du choix 
 
