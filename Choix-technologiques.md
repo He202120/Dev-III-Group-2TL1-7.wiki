@@ -52,7 +52,7 @@
 * Le Virtual Document Object-Model permet de créer des applications web légères et évolutives.
 
 ### Test facile 
-* Avec une structure bien définie, ReactJS facilite le test des composants et du code de l’interface utilisateur.      
+* La structure claire de React facilite le test des composants et du code d'interface utilisateur.    
 
 ## comme sources  
 https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/
