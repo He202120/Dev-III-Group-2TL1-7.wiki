@@ -35,23 +35,23 @@
 ## Nous avons choisi d'utiliser React en frontend parce que…    
  
 
-== Flux de travail de développement mature et simple à comprendre ==  
+### Flux de travail de développement mature et simple à comprendre  
 * Il offre une interface de développement optimisée ainsi qu'un langage de codage efficace pour la bibliothèque  
 * Les composants et les concepts de React sont vraiment simples à comprendre, il n'y a donc pas beaucoup de courbe d'apprentissage.  
 
-== Flexibilité et compatibilité ultimes ==  
+###  Flexibilité et compatibilité ultimes  
 * Il y a une contribution significative de la communauté étendue et établie de longue date.   
 * Il permet de générer les sites web statiques et de gérer le rendu côté serveur, le tout en suivant des directives et des philosophies de développement Web React simples et similaires.  
 
-== Réutilisation sans problème des composants ==  
+### Réutilisation sans problème des composants  
 * Permet la possibilité de réutiliser les composants, ce qui évite d'écrire le code à partir de zéro, ce qui permet d'économiser du temps et de l'argent.  
 * La modification du code dans un composant n'affecte pas les autres parties de l'application.  
 
-== Haute performance renforcée par le DOM virtuel ==  
+### Haute performance renforcée par le DOM virtuel   
 * Les manipulations virtuelles du DOM se font en interne, de manière autonome, ce qui économise considérablement les ressources matérielles.
 * Le Virtual Document Object-Model permet de créer des applications web légères et évolutives.
 
-== Test facile ==
+### Test facile 
 * Avec une structure bien définie, ReactJS facilite le test des composants et du code de l’interface utilisateur.      
 
 ## comme sources  
