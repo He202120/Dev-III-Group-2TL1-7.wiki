@@ -55,7 +55,8 @@
 * La structure claire de React facilite le test des composants et du code d'interface utilisateur.    
 
 ## comme sources  
-https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/
+CONSEILS, EMPLOI & TECH https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/  
+tech, méthodes et dernières actus https://www.bocasay.com/fr/avantages-reactjs-developpement-web/  
 
 
 # 4. Autres choix
