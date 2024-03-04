@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-Charlier.M | He202120 | [Lien US] | [Lien US] 
+Charlier.M | He202120 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-02) | [Lien US] 
 [nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
 Ciamala-K. G. | CiamalaKombeGreg | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#2-epics) | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-02)
+[nom étud 4] | [pseudo] | [Lien US] | [Lien US]
 Zanmo.W | zawil-10 | [Lien US] | [Lien US]  
 
 
