@@ -32,7 +32,7 @@
 
 # 3. Frontend
 
-## Nous avons choisi d'utiliser React en frontend parce que…    
+## Nous avons choisi d'utiliser React parce que…    
  
 
 ### Flux de travail de développement mature et simple à comprendre  
