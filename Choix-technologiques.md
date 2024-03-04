@@ -32,7 +32,7 @@
 
 # 3. Frontend
 
-**Nous avons choisi d'utiliser React en frontend parce que…**      
+## Nous avons choisi d'utiliser React en frontend parce que…       
 
 ## 3.1 Justification du choix 
 
