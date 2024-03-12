@@ -256,4 +256,3 @@ Le club de football souhaite mettre en place une plateforme permettant de gérer
 * [ ] Exporter les événements du calendrier vers un calendrier personnel.
 
 ## Critères d'acceptation
-
