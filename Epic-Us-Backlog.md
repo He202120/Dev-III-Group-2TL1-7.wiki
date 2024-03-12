@@ -255,4 +255,5 @@ Le club de football souhaite mettre en place une plateforme permettant de gérer
 * [ ] Pouvoir filtrer les événements par catégorie (matchs, entraînements, événements du club).
 * [ ] Exporter les événements du calendrier vers un calendrier personnel.
 
+## Critères d'acceptation
 
