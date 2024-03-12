@@ -256,3 +256,30 @@ Le club de football souhaite mettre en place une plateforme permettant de gérer
 * [ ] Exporter les événements du calendrier vers un calendrier personnel.
 
 ## Critères d'acceptation
+
+1. **Consultation du calendrier des matchs :**
+   - Le calendrier affiche toutes les dates, heures et lieux des matchs à venir.
+   - Les matchs sont triés par date de manière croissante.
+   - En cliquant sur un match, les détails de celui-ci sont consultables.
+
+2. **Gestion des matchs :**
+   - L'utilisateur peut ajouter, modifier et supprimer des matchs selon les besoins.
+   - Les modifications apportées à un match sont reflétées correctement dans le calendrier.
+
+3. **Consultation du calendrier des sessions d'entraînement :**
+   - Le calendrier affiche tous les horaires et lieux des sessions d'entraînement à venir.
+   - Les sessions d'entraînement sont triées par date de manière croissante.
+   - En cliquant sur une session d'entraînement, les détails de celle-ci sont consultables.
+
+4. **Gestion des sessions d'entraînement :**
+   - L'utilisateur peut ajouter, modifier et supprimer des sessions d'entraînement selon les besoins.
+   - Les modifications apportées à une session d'entraînement sont reflétées correctement dans le calendrier.
+
+5. **Consultation du calendrier des événements du club :**
+   - Le calendrier affiche tous les événements organisés par le club, tels que les fêtes, les tournois, les réunions, etc.
+   - Les événements sont triés par date de manière croissante.
+   - En cliquant sur un événement, les détails de celui-ci sont consultables.
+
+6. **Gestion des événements du club :**
+   - L'utilisateur peut ajouter, modifier et supprimer des événements organisés par le club selon les besoins.
+   - Les modifications apportées à un événement sont reflétées correctement dans le calendrier.
