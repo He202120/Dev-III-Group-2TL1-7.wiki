@@ -49,7 +49,6 @@ Nous avons choisi MongoDB pour plusieurs raisons :
 * Possède une architecture schématique dynamique qui fonctionne avec des données et un stockage non structurés.   
 * Dispose d'un modèle de base de données flexible qui s'adapte à des changements lors des évolutions du projet.   
 
-## 2.1 Justification du choix 
 
 # 3. Frontend  
 
