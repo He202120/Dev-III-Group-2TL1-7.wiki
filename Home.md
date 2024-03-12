@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football
 
 ## Membres du groupe
 
