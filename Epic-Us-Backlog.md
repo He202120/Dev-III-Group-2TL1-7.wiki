@@ -54,7 +54,7 @@ Le client aimerait avoir un outil pour facilité la gestion des joueurs (et autr
 ```
 
 `Tests physiologiques (Secondaire)`
-> En tant que client, j'aimerai pouvoir rajouter des joueurs aux gestionnaires via à des tests physiologiques afin de pouvoir déterminer si les joueurs voulant s'inscrire on un niveau suffisant pour rejoindre l'équipe.
+> En tant que client, j'aimerai pouvoir rajouter des joueurs aux gestionnaires via à des tests physiologiques afin de pouvoir déterminer si les joueurs voulant s'inscrire ont un niveau suffisant pour rejoindre l'équipe.
 
 ```
 1. Lancer des tests physiologiques
