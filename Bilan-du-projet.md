@@ -37,18 +37,18 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
+| Type de tâche | Dimitri .M | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      xxh   |            |            |            |
-| Analyse US    |      xxh   |            |            |            |
-| Réunion       |      xxh   |            |            |            |
-| Backend       |      xxh   |            |            |            |
-| Backend DB    |      xxh   |            |            |            |
-| Backend API   |      ...   | ...        |            |            |
-| Frontend      |            |            |            |            |
-| Rédaction wiki|            |            |            |            |
+| Formation     |      8h    |            |            |            |
+| Analyse US    |      1h    |            |            |            |
+| Réunion       |      5h    |            |            |            |
+| Backend       |      10h   |            |            |            |
+| Backend DB    |      3h    |            |            |            |
+| Backend API   |      7h    | ...        |            |            |
+| Frontend      |      20h   |            |            |            |
+| Rédaction wiki|      1h    |            |            |            |
 | ...           |            |            |            |            |
-| **Total**     |   **xxxh** |**xxxh**    |            |            |
+| **Total**     |   ** 45h** |**xxxh**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
