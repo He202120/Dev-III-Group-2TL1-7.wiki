@@ -15,7 +15,7 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Global 
 
-## Etudiant 1
+## Dimitri .M
 
 ## Etudiant 2
 
