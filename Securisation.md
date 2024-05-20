@@ -68,7 +68,7 @@ Risques :
 Importance :
 * Le VPS héberge des données et des applications sensibles qui doivent être protégées.
 * La configuration du VPS doivent rester intacts pour garantir le bon fonctionnement des services.
-* Le VPS doit être disponible en permanence pour éviter les interruptions de service.
+* Le VPS doit être disponible en permanence pour éviter les interruptions de service.   
 Risques :
 * Isolation défaillante : Sur un serveur virtuel partagé, une mauvaise isolation peut permettre à un attaquant d'accéder à d'autres environnements virtuels.
 * Accès non autorisé : Des attaquants pourraient obtenir un accès non autorisé au VPS, compromettant la sécurité des données et des applications.
