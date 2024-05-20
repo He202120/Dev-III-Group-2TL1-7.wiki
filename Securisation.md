@@ -24,14 +24,56 @@ ASPECTS LEGAUX
 ## 1.1 Biens à protéger
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+- Le code     
+- La DB      
+- le serveur        
+- Le vps      
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez : 
-  - quelles menaces risquent de l'impacter, 
+[Pour chaque élément, indiquez :  
+  - quelles menaces risquent de l'impacter,
+ 
+**1.2.1 Le Code** 
+
+Importance :
+* Le code source peut contenir des informations sensibles, comme des clés API, des informations d'identification ou des algorithmes propriétaires.
+* Toute modification non autorisée du code peut introduire des vulnérabilités ou des comportements malveillants.
+* Des attaques comme le déni de service peuvent empêcher l'accès au code ou le rendre inopérant.
+Risques :
+* Injection de code malveillant : Un attaquant pourrait insérer du code malveillant pour compromettre l'application.
+* Vol de propriété intellectuelle : Le code source peut être volé, entraînant une perte de propriété intellectuelle.
+* Défauts de sécurité : Des failles de sécurité dans le code peuvent être exploitées pour compromettre le système.
+
+**1.2.2 La Base de Données **
+
+Importance :
+* La base de données contient  des informations sensibles sur les utilisateurs, comme des données personnelles .
+* La corruption ou la modification non autorisée des données peut entraîner des pertes ou des erreurs graves.
+* Les données doivent être accessibles en permanence pour le bon fonctionnement de l'application.
+Risques :
+* Fuites de données : Les données sensibles peuvent être volées ou divulguées.
+* Corruption de données : Les données peuvent être altérées, rendant les informations erronées ou inutilisables.
+
+**1.2.3. Le Serveur**
+
+* Assurer que le serveur fonctionne correctement et n'a pas été compromis est essentiel pour maintenir la confiance dans le système.
+* Le serveur doit être en ligne et fonctionnel pour garantir l'accès aux services.
+Risques :
+* Accès non autorisé : Des attaquants pourraient obtenir un accès non autorisé au serveur, compromettant ainsi l'ensemble du système.
+* Exploitation des vulnérabilités : Les failles dans le logiciel du serveur peuvent être exploitées pour compromettre le système. 
+ 
+**1.2.4. Le VPS **  
+
+Importance :
+* Le VPS héberge des données et des applications sensibles qui doivent être protégées.
+* La configuration du VPS doivent rester intacts pour garantir le bon fonctionnement des services.
+* Le VPS doit être disponible en permanence pour éviter les interruptions de service.
+Risques :
+* Isolation défaillante : Sur un serveur virtuel partagé, une mauvaise isolation peut permettre à un attaquant d'accéder à d'autres environnements virtuels.
+* Accès non autorisé : Des attaquants pourraient obtenir un accès non autorisé au VPS, compromettant la sécurité des données et des applications.
+* Exploitation des vulnérabilités : Les failles dans la gestion du VPS ou dans le système d'exploitation peuvent être exploitées pour compromettre le serveur virtuel.
+
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
 
