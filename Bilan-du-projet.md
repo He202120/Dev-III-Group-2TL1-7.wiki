@@ -45,16 +45,16 @@ Trop peu utilisé, doit être plus souvent mise à jour
 
 | Type de tâche | Dimitri .M | Greg -C .K | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      8h    |     60h    |            |            |
-| Analyse US    |      1h    |      3h    |            |            |
-| Réunion       |      5h    |    60-80h  |            |            |
-| Backend       |      10h   |     13h    |            |            |
-| Backend DB    |      3h    |      3h    |            |            |
-| Backend API   |      7h    |     10h    |            |            |
-| Frontend      |      20h   |   30h-40h  |            |            |
-| Rédaction wiki|      1h    |       2h   |            |            |
+| Formation     |      8h    |     60h    |    60-70h  |            |
+| Analyse US    |      1h    |      3h    |       1h   |            |
+| Réunion       |      5h    |    60-80h  |      100h  |            |
+| Backend       |      10h   |     13h    |       80h  |            |
+| Backend DB    |      3h    |      3h    |       40h  |            |
+| Backend API   |      7h    |     10h    |       40h  |            |
+| Frontend      |      20h   |   35-45h   |     15-20h |            |
+| Rédaction wiki|      1h    |       2h   |       2h   |            |
 | ...           |            |            |            |            |
-| **Total**     |   ** 45h** |**178h**    |            |            |
+| **Total**     |   ** 45h** |**186-216h**|**258-273h**|            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
