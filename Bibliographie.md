@@ -7,6 +7,7 @@ Si URL :
 * OpenAI, 2024, https://chatgpt.com
 * Redux, Redux-Toolkit, 2024, https://redux-toolkit.js.org/rtk-query/usage/mutations 17-20/05/2024
 * npm, react-big-calendar, 2024, https://www.npmjs.com/package/react-big-calendar, 22/04/2024
+*
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
