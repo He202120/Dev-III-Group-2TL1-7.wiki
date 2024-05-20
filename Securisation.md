@@ -88,12 +88,16 @@ Classez ces menaces en fonction du risque.]
 * Redirection des données de notre conteneur MongoDB vers notre VPS qui l'héberge. 
 * Création d'un profil avec un mot de passe sécurisé pour l'accès à notre base de données.
 
-1.3.2. au niveau du vps 
+1.3.2. au niveau du VPS
 
 * Tous les conteneurs communiquent dans un seul et même réseau pour éviter que les données ne soient accessibles depuis le VPS. 
 * L'utilisation des micro services permet de prévenir les pertes en cas de panne des conteneurs.
 * Chargement des ports. 
 * Mise en place d'une authentification par clé SSH.
+
+1.3.3. au niveau du server   
+
+1.3.4. au niveau du code    
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
