@@ -29,9 +29,15 @@ _[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation
 
 ## Bilan de l'organisation du groupe
 
+Manque de communication et coordination sur le développement du projet
+
 ## Bilan de l'utilisation de Git
 
+Trop de branche on été créer et il y a eu un manque de maitrise de git par rapport à la gestion des conflit
+
 ## Bilan de l'utilisation du gestionnaire de tâches
+
+Trop peu utilisé, doit être plus souvent mise à jour
 
 ## Temps consacré au projet 
 
