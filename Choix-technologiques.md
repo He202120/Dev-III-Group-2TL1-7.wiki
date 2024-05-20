@@ -8,9 +8,7 @@
 
 ## **Express**
 
-## 1.1 Justification du choix 
-
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+## 1.1 Justification du choix   
 
 ### Nous avons choisi Express
 - car des frames work tel que Django, Rails, Laravel possèdent des paquets directement configurés donc nous évitons d’avoir une surcharge inutile dans notre code pour quelque chose que nous n’utiliserons jamais.  
