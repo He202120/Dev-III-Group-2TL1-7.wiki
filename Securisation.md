@@ -97,10 +97,15 @@ Classez ces menaces en fonction du risque.]
 
 1.3.3. au niveau du server 
 
-vole de session 
-le hackings
-l'exploitation de failles de fixation de session  
-
+**HTTP only**
+Pour empêcher l'accès aux cookies par des voleurs via JavaScript (côté client).  
+réduisez le risque d'attaques de type cross site Scripting, étant donné que le cookie de session ne peut pas être lu ou volé par des scripts malveillants.   
+**Secure**
+Pour garantir que les cookies ne sont envoyés que sur des connexions HTTPS.   
+pour protéger les données des utilisateurs contre une attaque de type "man-in-the-middle" sur des réseaux non sécurisés.
+**Same site**   
+Pour contrôler si un cookie est envoyé avec les requêtes inter-sites.  
+pour prévenir les attaques de type Cross-Site Request Forgery (CSRF), il est important d'utiliser les directives "Strict" ou "Lax" dans les attributs du cookie.
 1.3.4. au niveau du code    
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
