@@ -45,7 +45,7 @@ Risques :
 * Vol de propriété intellectuelle : Le code source peut être volé, entraînant une perte de propriété intellectuelle.
 * Défauts de sécurité : Des failles de sécurité dans le code peuvent être exploitées pour compromettre le système.
 
-**1.2.2 La Base de Données **
+**1.2.2 La Base de Données**
 
 Importance :
 * La base de données contient  des informations sensibles sur les utilisateurs, comme des données personnelles .
@@ -63,7 +63,7 @@ Risques :
 * Accès non autorisé : Des attaquants pourraient obtenir un accès non autorisé au serveur, compromettant ainsi l'ensemble du système.
 * Exploitation des vulnérabilités : Les failles dans le logiciel du serveur peuvent être exploitées pour compromettre le système. 
  
-**1.2.4. Le VPS **  
+**1.2.4. Le VPS**  
 
 Importance :
 * Le VPS héberge des données et des applications sensibles qui doivent être protégées.
