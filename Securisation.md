@@ -69,6 +69,7 @@ Importance :
 * Le VPS héberge des données et des applications sensibles qui doivent être protégées.
 * La configuration du VPS doivent rester intacts pour garantir le bon fonctionnement des services.
 * Le VPS doit être disponible en permanence pour éviter les interruptions de service.   
+
 Risques :
 * Isolation défaillante : Sur un serveur virtuel partagé, une mauvaise isolation peut permettre à un attaquant d'accéder à d'autres environnements virtuels.
 * Accès non autorisé : Des attaquants pourraient obtenir un accès non autorisé au VPS, compromettant la sécurité des données et des applications.
@@ -79,7 +80,20 @@ Risques :
 
 Classez ces menaces en fonction du risque.]
 
-## 1.3 Contre-mesures
+## 1.3 Contre-mesures  
+
+1.3.1. au niveau de la DB  
+
+* Redémarrage de la base de données lorsque le Dockerfile du backend plante.
+* Redirection des données de notre conteneur MongoDB vers notre VPS qui l'héberge. 
+* Création d'un profil avec un mot de passe sécurisé pour l'accès à notre base de données.
+
+1.3.2. au niveau du vps 
+
+* Tous les conteneurs communiquent dans un seul et même réseau pour éviter que les données ne soient accessibles depuis le VPS. 
+* L'utilisation des micro services permet de prévenir les pertes en cas de panne des conteneurs.
+* Chargement des ports. 
+* Mise en place d'une authentification par clé SSH.
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
