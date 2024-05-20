@@ -43,18 +43,18 @@ Trop peu utilisé, doit être plus souvent mise à jour
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Dimitri .M | Etudiant 2 | Etudiant 3 |  Etudiant 4 |
+| Type de tâche | Dimitri .M | Greg -C .K | Etudiant 3 |  Etudiant 4 |
 |---------------|------------|------------|------------|------------|
-| Formation     |      8h    |            |            |            |
-| Analyse US    |      1h    |            |            |            |
-| Réunion       |      5h    |            |            |            |
-| Backend       |      10h   |            |            |            |
-| Backend DB    |      3h    |            |            |            |
-| Backend API   |      7h    | ...        |            |            |
-| Frontend      |      20h   |            |            |            |
-| Rédaction wiki|      1h    |            |            |            |
+| Formation     |      8h    |     60h    |            |            |
+| Analyse US    |      1h    |      3h    |            |            |
+| Réunion       |      5h    |    60-80h  |            |            |
+| Backend       |      10h   |     13h    |            |            |
+| Backend DB    |      3h    |      3h    |            |            |
+| Backend API   |      7h    |     10h    |            |            |
+| Frontend      |      20h   |   30h-40h  |            |            |
+| Rédaction wiki|      1h    |       2h   |            |            |
 | ...           |            |            |            |            |
-| **Total**     |   ** 45h** |**xxxh**    |            |            |
+| **Total**     |   ** 45h** |**178h**    |            |            |
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
