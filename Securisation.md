@@ -97,13 +97,13 @@ Classez ces menaces en fonction du risque.]
 
 1.3.3. au niveau du server 
 
-**HTTP only**
+**HTTP only**   
 Pour empêcher l'accès aux cookies par des voleurs via JavaScript (côté client).  
 réduisez le risque d'attaques de type cross site Scripting, étant donné que le cookie de session ne peut pas être lu ou volé par des scripts malveillants.   
-**Secure**
+**Secure**    
 Pour garantir que les cookies ne sont envoyés que sur des connexions HTTPS.   
 pour protéger les données des utilisateurs contre une attaque de type "man-in-the-middle" sur des réseaux non sécurisés.
-**Same site**   
+**Same site**     
 Pour contrôler si un cookie est envoyé avec les requêtes inter-sites.  
 pour prévenir les attaques de type Cross-Site Request Forgery (CSRF), il est important d'utiliser les directives "Strict" ou "Lax" dans les attributs du cookie.
 1.3.4. au niveau du code    
