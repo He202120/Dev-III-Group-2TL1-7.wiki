@@ -87,3 +87,9 @@ tech, méthodes et dernières actus https://www.bocasay.com/fr/avantages-reactjs
 
 # 4. Autres choix
 
+## vite
+utilisation de la technologie vite pour facilité le développement du projet web.
+
+## React-bootstrap 
+
+utilisation de la technologie react-bootstrap pour tous ce qui touche au css pour l'affichage de certaine fonctionnalité du frontend.
