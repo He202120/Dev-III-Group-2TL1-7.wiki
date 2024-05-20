@@ -95,7 +95,11 @@ Classez ces menaces en fonction du risque.]
 * Chargement des ports. 
 * Mise en place d'une authentification par clé SSH.
 
-1.3.3. au niveau du server   
+1.3.3. au niveau du server 
+
+vole de session 
+le hackings
+l'exploitation de failles de fixation de session  
 
 1.3.4. au niveau du code    
 
