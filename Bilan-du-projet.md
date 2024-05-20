@@ -43,18 +43,18 @@ Trop peu utilisé, doit être plus souvent mise à jour
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Dimitri .M | Greg -C .K | Martin .C  | Etudiant 4 |
-|---------------|------------|------------|------------|------------|
-| Formation     |      10h   |     60h    |    60-70h  |            |
-| Analyse US    |      1h    |      3h    |       1h   |            |
-| Réunion       |      50h   |    60-80h  |      100h  |            |
-| Backend       |      10h   |     13h    |       80h  |            |
-| Backend DB    |      3h    |      3h    |       40h  |            |
-| Backend API   |      8h    |     10h    |       40h  |            |
-| Frontend      |      20h   |   35-45h   |     15-20h |            |
-| Rédaction wiki|      1h    |       2h   |       2h   |            |
-| ...           |            |            |            |            |
-| **Total**     |   **82h**  |**173-203h**|**258-273h**|            |
+| Type de tâche | Dimitri .M | Greg -C .K | Martin .C  | Wilfried .Z |
+|---------------|------------|------------|------------|-------------|
+| Formation     |      10h   |     60h    |    60-70h  |    25h      |
+| Analyse US    |      1h    |      3h    |       1h   |     1h      |
+| Réunion       |      50h   |    60-80h  |      100h  |    90h      |
+| Backend       |      10h   |     13h    |       80h  |    15h      |
+| Backend DB    |      3h    |      3h    |       40h  |     7h      |
+| Backend API   |      8h    |     10h    |       40h  |     6h      |
+| Frontend      |      20h   |   35-45h   |     15-20h |     17h     |
+| Rédaction wiki|      1h    |       2h   |       2h   |     3h      |
+| ...           |            |            |            |             |
+| **Total**     |   **82h**  |**173-203h**|**258-273h**|  **164h**   | 
 
 _[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
 
