@@ -21,6 +21,8 @@
 Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Watteren. Il s'occupe de la gestion du club (matériel, infrastucture, etc) mais aussi de la composition des équipes.
 
 ## 1.2 Contacts avec le client
+**Numéro de téléphone** : +32.488.13.32.56
+**E-mail** : jfcinfos@gmail.com
 
 ### 1.2.1 Organisation des interactions avec le client
 
