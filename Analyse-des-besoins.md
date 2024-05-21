@@ -22,6 +22,7 @@ Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la r�
 
 ## 1.2 Contacts avec le client
 **Numéro de téléphone** : +32.488.13.32.56
+
 **E-mail** : jfcinfos@gmail.com
 
 ### 1.2.1 Organisation des interactions avec le client
