@@ -18,7 +18,7 @@
  
 ## 1.1 Présentation du client 
 
-Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Watteren. Il s'occupe de la gestion du club (matériel, infrastucture, etc) mais aussi de la composition des équipes.
+Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la région de Wetteren. Il s'occupe de la gestion du club (matériel, infrastucture, etc) mais aussi de la composition des équipes.
 
 ## 1.2 Contacts avec le client
 **Numéro de téléphone** : +32.488.13.32.56
@@ -26,6 +26,9 @@ Monsieur Jefferson est le manager d'un équipe de football D2 amateur dans la r�
 **E-mail** : jfcinfos@gmail.com
 
 ### 1.2.1 Organisation des interactions avec le client
+* Premier contact prévu pour le 18/02/2024. Les fonctionnalités sont choisis, vérifiées et validées.
+* Deuxième contact non officiel du 05/03/2024. Discussion sur l'état du site et l'avancement.
+* Dernier contact non officiel du 02/04/2024. Discussion sur l'avancement et léger changement sur l'attente final.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
@@ -35,8 +38,8 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |  18/02/2024  | Les fonctionnalités du site | il valide nos idées proposées |
-|              |                       |                    |
-|              |                       |                    |
+|  05/03/2024  | Avancement générale   |  Attente d'un résultat plus concret         |
+|  02/04/2024  | Déploiement           |  Demande d'une concrétisation de la base du projet      |
 
 
 # 2. Description du Projet
