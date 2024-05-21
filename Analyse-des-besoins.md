@@ -45,22 +45,23 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 # 2. Description du Projet
 
 ## 2.1 Contexte
-
+Jefferson Tshiamala, ancien entraineur/joueur qui a rejoinds le club du RFC Wetteren aimerait avoir en sa possession un moyen de pouvoir communiquer les futurs match et composition, ainsi que d'autres éléments divers au autres membres de l'équipe (staff, joueurs, etc.).
 
 ## 2.2. Description du besoin 
-
-_[claire et complète + comment il se débrouille actuellement]_
+Notre client aimerait pouvoir communiquer via un site web dynamique et ergonomique, les compositions et évènements en lien avec l'équipe. Ce site doit être compréhensible par les futurs développeur et administrateur, il doit donc avoir une base en Javascript et une base de donnée NoSQL. Une marge de 4 mois est donnée pour obtenir un résultat minimal, avec une mise en production nécessaire.
 
 ## 2.3. Solution imaginée avec le client 
 
 _[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+Ce site permettra de faciliter le processus de création de composition d'équipe, il donnera aussi un accès à tous membres aux futur composition et évènements du club sans avoir à passer par un moyen physique (gain de temps et facilité de communication).
 
 ## 2.5. Contraintes 
-
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+* Base du projet en Javascript.
+* Base de donnée NoSQL.
+* Ergonomie minimal.
+* Utilisation facile pour toutes personnes.
 
 ## 2.6. Alternatives existantes
  
