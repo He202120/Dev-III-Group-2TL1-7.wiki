@@ -15,7 +15,14 @@
 ```
 ## 1. Choix de conception pour l'API
 
+Création de 2 chemain /api/v1 avec /admin pou toutes les routes dédier au admin (entraineur) et /user pour tout les utilsateurs (joueur de foot)
+
 ## 2. Documentation de l'API
-_Lien vers la doc, ou directement la documentation_
+
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/844ffc44-6bb7-4c3d-9e02-f9db18c62026)
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/72f7f7c8-c4aa-40bc-9e37-a3763b9cea5b)
+
 
 ## 3. Outils utilisés pour développer et tester l'API 
+
+Utilisation de Redux-ToolKit pour centralisé les route et et pouvoir les réutilisé grâce à des mutations.
