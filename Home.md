@@ -8,7 +8,7 @@ Charlier.M | He202120 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1
 Dimitri.M | HE202140 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-04)| [Lien US] 
 Ciamala-K. G. | CiamalaKombeGreg | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#2-epics) | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US]
-Zanmo.W | zawil-10 | [Lien US]https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-03 | [Lien US]  
+Zanmo.W | zawil-10 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Epic-Us-Backlog#epic-03) | [Lien US]  
 
 
 ## Description du projet
