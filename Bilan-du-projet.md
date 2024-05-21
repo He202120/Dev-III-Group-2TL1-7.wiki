@@ -33,7 +33,7 @@ Manque de communication et coordination sur le développement du projet
 
 ## Bilan de l'utilisation de Git
 
-Trop de branche on été créer et il y a eu un manque de maitrise de git par rapport à la gestion des conflit
+Trop de branche on été créé et il y a eu un manque de maitrise de git par rapport à la gestion des conflit
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
