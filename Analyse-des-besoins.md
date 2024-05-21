@@ -46,6 +46,7 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.1 Contexte
 
+
 ## 2.2. Description du besoin 
 
 _[claire et complète + comment il se débrouille actuellement]_
