@@ -33,4 +33,5 @@ Création de 2 chemin /api/v1 avec /admin pour toutes les routes dédié au admi
 * Mise en place de Dotenv pour utiliser un fichier .env.
 * Mise en place de base-error-handler pour générer des erreurs en cas de problème avec l'API.
 * Utilisation express-async-handler, middleware pour gérer les exceptions à l’intérieur des routes express asynchrones et les transmettre à vos gestionnaires d’erreurs express.
+* Utilisation de Mongoose pour interagir plus facilement avec MongoDB.
 
