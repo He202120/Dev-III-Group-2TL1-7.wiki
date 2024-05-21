@@ -1,5 +1,7 @@
 # 0. Lien de la vidéo de présentation du projet 
-_[La vidéo doit être déposée dans votre canal d'équipe Teams]_
+https://www.youtube.com/watch?v=9rixEm85aUk
+
+il manque pour l'instant dans la vidéo de présentation 2 US fonctionnel la possibilité de modifier les informations d'un compte utilisateurs (juste l'email et le nom) grâce au bouton update et aussi montré la fonctionnalité de modifier grâce au bouton modifier le poste d'un joueur dans players-info.
 
 # 1. Bilan de la web app réalisée
 
