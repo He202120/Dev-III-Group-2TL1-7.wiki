@@ -18,3 +18,7 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+https://www.youtube.com/watch?v=9rixEm85aUk
+
+il manque pour l'instant dans la vidéo de présentation 2 US fonctionnel la possibilité de modifier les informations d'un compte utilisateurs (juste l'email et le nom) grâce au bouton update et aussi montré la fonctionnalité de modifier le poste d'un joueur.
