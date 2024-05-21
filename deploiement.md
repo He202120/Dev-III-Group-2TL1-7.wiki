@@ -11,16 +11,13 @@
 
 ## 1. Choix du serveur d'hébergement
 
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+Hébergement du server sur le vps uttilisé en admin 2. Le vps étant déjà sécurisé, il a été assez simple de déployé notre projet dans un container docker contenant un server Nginx. Nous avons choisit le server Nginx car nous connaissions déjà la manière pour bien le configurer grâce au cours de madame Van Den Schrieck en admin 2. De plus cela ne nous coute rien personnellement car le vps appartient à l'école. Mais nous avons tout de même acheté un nom de domaine .XYZ pour le coup de 2€ par an.
 
-## 2. Choix du serveur d'hébergement
-
-[Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
-
-## 3. Technique de déploiement
+## 2. Technique de déploiement
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
-## 4. Automatisation (CI/CD)
+
+## 3. Automatisation (CI/CD)
 
 
