@@ -114,7 +114,7 @@ Vite est simple à configurer et s’intègre bien avec des projets existants sa
 
 ## React-bootstrap 
 
-### Pourquoi Utiliser React Bootstrap pour le CSS
+### Pourquoi Utiliser React Bootstrap
 
 React Bootstrap est une bibliothèque qui permet d'intégrer les fonctionnalités de Bootstrap dans des applications React. Voici les principaux avantages et le but de son utilisation :
 
