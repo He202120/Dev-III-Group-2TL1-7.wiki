@@ -17,8 +17,7 @@ Zanmo.W | zawil-10 | [Lien US](https://github.com/He202120/Dev-III-Group-2TL1-7/
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
-Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il voudrait un site web permettant à lui et son équipe de s'occuper de la gestion du club tel que les 
+Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il voudrait un site web permettant à lui et son équipe de s'occuper de la gestion du club.    
 
 ## Technologies choisies
 
