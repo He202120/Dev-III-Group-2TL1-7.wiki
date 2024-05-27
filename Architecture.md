@@ -23,8 +23,7 @@
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+NO SQL
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
