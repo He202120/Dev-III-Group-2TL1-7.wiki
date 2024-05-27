@@ -11,7 +11,7 @@
 # 1. Backend
 
 ## 1.1 Organisation du code
-[backend](https://github.com/He202120/Dev-III-Group-2TL1-7)   
+[backend](https://github.com/He202120/Dev-III-Group-2TL1-7/tree/main/backend)   
 
 ## 1.2 Diagramme de classes UML
 
