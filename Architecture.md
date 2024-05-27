@@ -29,6 +29,8 @@ NO SQL
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
 
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/40716eb7-cca3-4c30-a6a3-67478faf08a7)   
+   
 # 3. Frontend
 
 ## 3.1 Organisation du code
