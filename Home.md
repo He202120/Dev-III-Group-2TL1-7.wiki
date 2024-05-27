@@ -38,5 +38,5 @@ Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il v
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ...
+
 
