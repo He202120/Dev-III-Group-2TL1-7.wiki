@@ -39,5 +39,14 @@ NO SQL
 
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/8f207fd3-5abe-4184-bb15-6e24ceda8c43)  
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/93ea07fa-5239-4748-b379-92fa224e01c5)  
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/1ed7e61a-cc6c-40f7-a6f6-4ec7ede5a79c)  
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/9d7d9772-4386-48f0-baf8-899076507fda)  
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/bab7fe74-9905-4c15-8527-3cd507c683d9)
+
+
+
+
+
 
