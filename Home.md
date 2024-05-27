@@ -32,7 +32,7 @@ Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il v
 * [Gestionnaire de tâches](https://url_to_fill)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API](https://url_to_fill)
+* [Documentation de l'API](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/API)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 
