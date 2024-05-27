@@ -1,8 +1,4 @@
-# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football
-
-## Lien du site web
-
-https://wetterenmanager.xyz/
+# Dev Web - Groupe 2TL1-7 - Projet Gestionnaire Football   
 
 ## Membres du groupe
 
