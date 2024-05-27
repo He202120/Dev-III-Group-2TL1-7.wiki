@@ -15,6 +15,7 @@ Hébergement du server sur le vps uttilisé en admin 2. Le vps étant déjà sé
 
 ## 2. Technique de déploiement
 
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/0236af99-fc7f-4ed5-8011-c830553b414a)  
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
 
