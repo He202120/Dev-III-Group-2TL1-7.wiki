@@ -35,7 +35,7 @@ NO SQL
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+[frontend](https://github.com/He202120/Dev-III-Group-2TL1-7/tree/main/frontend)   
 
 ## 3.2 Apparence
 
