@@ -25,6 +25,10 @@ Notre client Mr.Jefferson est le manager d'une équipe de football amateur, il v
 
 [Accès au site du projet](https://wetterenmanager.xyz/)
 
+## Video de présentation du site
+
+https://www.youtube.com/watch?v=xhxfkI9azlc
+
 
 ## Liens vers les outils
 
