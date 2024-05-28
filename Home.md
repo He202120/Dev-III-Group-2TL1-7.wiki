@@ -37,6 +37,5 @@ https://www.youtube.com/watch?v=xhxfkI9azlc
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/API)
-* [Vidéo de présentation du projet final](https://url_to_fill)
 
 
