@@ -22,7 +22,6 @@
 5. 
    [5.a API](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/API)
 
-    [5.b US persos détaillées](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Us-personelles)
 
 6. 
     [6.a Déploiement](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/deploiement)
