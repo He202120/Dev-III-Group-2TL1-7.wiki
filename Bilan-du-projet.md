@@ -5,23 +5,26 @@ il manque pour l'instant dans la vidéo de présentation 2 US fonctionnel la pos
 
 # 1. Bilan de la web app réalisée
 
-_[Etes-vous arrivés à un objectif satisfaisant dans le cadre de ce projet ? Chacune des phases a-t-elle été correctement menée à bien?  Le client est-il content?  Et vous ? Que faudrait-il ajouter ? ]_
+Le projet est satisfaisant, nous sommes presque arrivé à tout nos objectif:
+* il manque un peu de taylwind_CSS pour l'affichage, 
+* Un gestionnaire de matériel du club
+* Un moyen de calculer les stats des joueurs
 
-_[Y a-t-il des bugs résiduelles ou une dette technique ? Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées. A refaire, comment améliorer l'application ?]_
-
-_[Y a-t-il eu des changements d'architecture durant le projet, pour quelles raisons ?]_
+Nous avons tout de même changé l'infrastructure en cours de développement de projet, Nous avons décidé d'utilisé une base d'un projet Open Source permettant d'avoir un système de tokens sécurisé, une maître de la gestion des ressource de l'API et d'avoir un affichage User et Admin.
 
 # 2. Points forts du projet
-
-_[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]_
 
 ## Global 
 
 ## Dimitri .M
 
+Mise en place des mutations avec reduxtool kit
+
 ## Greg -C .K
 
 ## Martin .C
+
+hébergement de l'infrastructure sur un vps personnel, permettant de tout gérer et de ne pas dépendre de quelqu'un d'autre.
 
 ## Wilfried .Z
 
@@ -44,8 +47,6 @@ Trop de branche on été créé et il y a eu un manque de maitrise de git par ra
 Trop peu utilisé, doit être plus souvent mise à jour
 
 ## Temps consacré au projet 
-
-[Tableau à adapter à votre projet sur base de vos timesheets]
 
 | Type de tâche | Dimitri .M | Greg -C .K | Martin .C  | Wilfried .Z | Etudiant 5 |
 |---------------|------------|------------|------------|-------------|------------|
