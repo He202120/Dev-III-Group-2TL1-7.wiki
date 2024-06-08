@@ -13,12 +13,6 @@
 ## 1.1 Organisation du code
 [backend](https://github.com/He202120/Dev-III-Group-2TL1-7/tree/main/backend)   
 
-## 1.2 Diagramme de classes UML
-
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
-
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
@@ -26,6 +20,8 @@
 NO SQL
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
+
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/69700c5c-f9bf-44f4-bffb-0f9ba488aa7d)
 
 ## 2.3 Autres diagrammes de fonctionnement et d'architecture (ou autres informations utiles)
 
