@@ -1,6 +1,6 @@
 # 1. Explication et justification du git workflow utilisé
 
-##Github flow
+## Github flow
 
 * Dans le cadre de notre stratégie de développement, nous avons opté pour un modèle de gestion des branches axé sur la fonctionnalité. Chaque développeur travaille sur sa propre branche dédiée pour la fonctionnalité en cours de développement. Toutes ces branches sont ensuite fusionnées dans une branche centrale nommée "develop", qui reflète l'état actuel du développement et est synchronisée avec la branche principale "main".
 
