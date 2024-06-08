@@ -1,5 +1,3 @@
-# Résumé coaching 2a
-
 # 1. Description du Client
 
 ## 1.1 Présentation du client 
