@@ -1,11 +1,6 @@
-# Résumé coaching 4 
-```diff
-+ Le groupe peut expliquer et justifier son choix de workflow git.
-+ Le groupe peut montrer que tout est en place et que tous les membres du groupes utilisent déjà git pour le projet.
+# 1. Explication et justification du git workflow utilisé
 
-```
-## 1. Explication et justification du git workflow utilisé
-#Github flow
+##Github flow
 
 * Dans le cadre de notre stratégie de développement, nous avons opté pour un modèle de gestion des branches axé sur la fonctionnalité. Chaque développeur travaille sur sa propre branche dédiée pour la fonctionnalité en cours de développement. Toutes ces branches sont ensuite fusionnées dans une branche centrale nommée "develop", qui reflète l'état actuel du développement et est synchronisée avec la branche principale "main".
 
