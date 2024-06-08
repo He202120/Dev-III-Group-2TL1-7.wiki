@@ -1,11 +1,3 @@
-# Résumé coaching 7
-```diff
-+ Chaque membre du groupe a déposé sa vidéo personnelle dans le Teams de son groupe.
-
-+ L'étudiant a réalisé seul l'implémentation de cette User Story.
-+ L'étudiant a soigneusement utilisé le gestionnaire de code, de tâches et de temps lors de l'implémentation de sa US personnelle.
-```
-
 Pour rappel, cette vidéo de moins de 10 minutes présente la US personnelle implémentée par l'étudiant.e seul.e. La vidéo peut être très simple (enregistrée avec Teams par exemple).
 Elle doit contenir dans cet ordre :
 
@@ -18,4 +10,8 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+### Martin C.
 https://www.youtube.com/watch?v=zmpthGSA608
+
+### Dimitri M.
