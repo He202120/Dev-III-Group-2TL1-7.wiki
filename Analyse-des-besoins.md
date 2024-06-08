@@ -53,7 +53,8 @@ _[avec comparaisons d'autres applications similaires existantes + mise en valeur
 
 ## 2.7. Objectifs long terme de ce projet 
 
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+* rajout potentiel de fonctionnalité si demandé
+* cout 2€ par an pour le nom de domaine .xyz, plus calcule du coup énergétique pour l'hébergement du vps
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
