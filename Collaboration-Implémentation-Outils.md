@@ -44,26 +44,34 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+mise en place d'un groupe de discussion et d'un vocal sur un serveur discord.
 
 # 2. Ambiance dans le groupe
 
-_[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+Il y a eu quelque tentions du au manque de communication entre certain membres du groupe, mais nous avons pris le temps d'en parler lors d'une séance avec Monsieur Noël et tout est redevenu normal par la suite.
 
 # 3. Outils utilisés
 
-
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Nous avons suivie les recommandations de Monsieur Noël en utilisants Git project. Nous avons réaliser les tâches en fonctions de leur priorité par rapport au deadline de chaque semaine. 
 
 ## 3.2 Gestionnaire de temps
 
+Git Project et Notion
+
 ## 3.3 Outils de communication et de partage
+
+utilisations de Discord
 
 ## 3.4 Outils de développement
 
-_[IDE, extensions, test, etc...]_
+Utilisation de Visual Studio code avec les extensions : 
+
+* Live Server
+* MongoDB for VS Code
+* GitLens 
+* vscode-icons
 
 ## 3.5 Autres outils
 
