@@ -29,11 +29,6 @@ Utilisation de Visual Studio code avec les extensions :
 * GitLens 
 * vscode-icons
 
-## 3.5 Autres outils
-
-_[Quels autres outils ont été utilisés?  Pourquoi?]_
-
-
 # 4. Qualité du code
 
-_[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]_
+Nous n'avons pas mis en place de type scripte et nous avons malheureusement oublié d'instauré l'utilisation d'un linting pour tout le monde. Mais par contre nous avons mis une structure de comment on code la partie Backend pour qu'il soit assez simple de s'y retrouver dans le code facilitant la détection d'erreur. Néanmoins, Nous n'avons rien imposé dans le contenu des pages du frontend ce qui complexifie la détection des erreurs dans le front. Bien évidemment, nous faisons des pull request pour qu'il y ait de toute façon un check du code.
