@@ -61,9 +61,6 @@ Trop peu utilisé, doit être plus souvent mise à jour
 | ...           |            |            |            |             |     xh     |
 | **Total**     |   **82h**  |**173-203h**|**258-273h**|  **164h**   |   **xh**   |
 
-_[+ analyse réflexive : Qu'avez-vous pensé de l'investissement en temps ? Comment les efforts ont-ils été réparti dans le projet ? Le travail a-t-il été équilibré entre vous?  ]_
-
-
 # Bilans individuels
 
-_[Ne pas oublier de remettre le formulaire individuel qui fera office de rapport individuel.]_
+Voire formulaire de Monsieur Van Dormael
