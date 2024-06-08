@@ -31,4 +31,35 @@ Utilisation de Visual Studio code avec les extensions :
 
 # 4. Qualité du code
 
-Nous n'avons pas mis en place de type scripte et nous avons malheureusement oublié d'instauré l'utilisation d'un linting pour tout le monde. Mais par contre nous avons mis une structure de comment on code la partie Backend pour qu'il soit assez simple de s'y retrouver dans le code facilitant la détection d'erreur. Néanmoins, Nous n'avons rien imposé dans le contenu des pages du frontend ce qui complexifie la détection des erreurs dans le front. Bien évidemment, nous faisons des pull request pour qu'il y ait de toute façon un check du code.
+nous avons utilisé un fichier .eslintrc.cjs qui est une configuration pour ESLint, un outil de linting pour JavaScript et ses dérivés.
+
+## ESLint Configuration
+
+### Environnement
+- Navigateur
+- ECMAScript 2020
+
+### Configurations Étendues
+- Règles recommandées par ESLint
+- Règles recommandées pour React
+- Règles JSX spécifiques à React 17+
+- Règles recommandées pour les Hooks React
+
+### Options du Parser
+- ECMAScript version la plus récente
+- Modules ECMAScript
+
+### Répertoires et Fichiers Ignorés
+- `dist`
+- `.eslintrc.cjs`
+
+### Paramètres React
+- Version de React : 18.2
+
+### Plugins
+- `react-refresh`
+
+### Règles Spécifiques
+- `react-refresh/only-export-components`
+  - Avertir si des composants non conformes sont exportés
+  - Autoriser l'exportation de constantes
