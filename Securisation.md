@@ -122,25 +122,28 @@ pour prévenir les attaques de type Cross-Site Request Forgery (CSRF), il est im
 
 # 2. Sécurisation
 
-[Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
+* Désactivation du mot de passe et mise en place d'un clé RSA pour ce connecter en `SSH` sur le VPS.
+* Mise en place de Fail2Ban.
+* Isolation grâce aux Containers Docker.
+* Mise en place d'un mot de passe sur la DB.
 
 # 3. Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+Nous avons mis en place un système de tokens et de cookies sécurisé,  Nous avons aussi mis en place une gestion des ressource de l'api, avec une limitation de requêtes sur un cours l'abs de temps. Nous pouvons aussi voir les logs des container grâce à la commande `docker logs` et voir l'état des containers avec la commande `docker ps` ou `docker container ls`.
 
 # 4. Cadre légal
 
 ## 4.1 Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+Respect des donnés privées le cryptages des mot de passe dans la DB 
 
 ## 4.2 Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+Utilisation de la librairie bcrypte de npm pour crypter les données pour qu'elle ne soit pas lisible en claire dans la DB
 
 # 5. Bilan et Limites
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
+On aurait pu crypté plus de données personnel tel que l'email ou le numéro de téléphone par exemple. Mais en général nous ne voyons pas tellement ce que nous aurions pu mettre en plus en part s'imposer le faite de respecter complétement la norme RGPD.
 
 
 
