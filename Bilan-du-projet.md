@@ -1,5 +1,5 @@
 # 0. Lien de la vidéo de présentation du projet 
-https://www.youtube.com/watch?v=9rixEm85aUk
+https://www.youtube.com/watch?v=xhxfkI9azlc
 
 il manque pour l'instant dans la vidéo de présentation 2 US fonctionnel la possibilité de modifier les informations d'un compte utilisateurs (juste l'email et le nom) grâce au bouton update et aussi montré la fonctionnalité de modifier grâce au bouton modifier le poste d'un joueur dans players-info.
 
