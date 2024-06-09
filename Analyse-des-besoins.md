@@ -56,7 +56,4 @@ _[avec comparaisons d'autres applications similaires existantes + mise en valeur
 * rajout potentiel de fonctionnalité si demandé
 * cout 2€ par an pour le nom de domaine .xyz, plus calcule du coup énergétique pour l'hébergement du vps
 
-## 2.8. Présentation des principes de conception UI et du Design
-
-_[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique, Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...]_ 
 
