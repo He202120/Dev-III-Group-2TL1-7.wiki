@@ -59,9 +59,23 @@ _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 J'ai réalisé des tests du côté des administrateurs (managers du club) sur la liste des utilisateurs. Ces tests visent à vérifier que les utilisateurs s'inscrivent correctement et que leurs informations s'affichent conformément aux paramètres saisis. J'ai également effectué une vérification de la modification du profil administrateur. Mon objectif était de m'assurer que les champs permettant d'introduire les nouvelles données sont bien présents dans le document, ainsi que le bouton permettant d'enregistrer les modifications.
 
-_[Lien vers le code de test produit par l'étudiant]_
+### Lien vers le code de test
+
+[Lien vers le code de test produit par l'étudiant](https://github.com/He202120/Dev-III-Group-2TL1-7/tree/develop1/frontend/tests)
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+Nous avons choisi d'utiliser Vitest pour effectuer nos tests car nous développons notre projet avec Vite. Vitest s'intègre parfaitement avec Vite, offrant une configuration rapide et une expérience de test cohérente et efficace, ce qui optimise notre flux de travail.
+
+### Interface de vitest
+
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/42a33d53-b9b5-4642-aa36-0513547faa7f)
+
+### Schéma des fichiers et modules externe impactés par le test
+
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/9c090221-c9c9-455f-bc90-5deaed3bd77e)
+
+Voici le tableau input/output du test 
+
 
 ## 4.2 Etudiant 2
 
