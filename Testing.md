@@ -80,7 +80,19 @@ Nous avons choisi d'utiliser Vitest pour effectuer nos tests car nous développo
 
 ![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/069b7fa2-9594-455c-8ed1-c87e24e21757)
 
-## 4.2 Etudiant 2
+## 4.2 Dimitri M.
+
+J'ai mise en place différent test pour mon US personnelle correspondant à l'agenda.
+Du côté administrateur et utilisateur je vérifie si j'ai bien récupéré le rendu du composant `<Liste_evenement />`.
+Ensuite, du côté administrateur, J'ai vérifier si le formulaire pour rajouter des évènement existait bien. Enfin j'ai vérifié ci les erreurs ce génèrent bien en cas de mauvais submit du formulaire.
+
+### Vitest
+voici un screen de tous les modules importé pour effectuer correctement du component Agenda.Data.jsx du côté Admin.
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/314d0447-3b1a-47a9-b09c-867348ca11db)
+
+Et voici les Tests:
+
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/115943634/ebc6f581-d25e-47fc-97de-f75e95c2516d)
 
 ## 4.3 Etudiant 3
 
