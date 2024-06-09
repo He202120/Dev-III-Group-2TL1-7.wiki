@@ -74,8 +74,9 @@ Nous avons choisi d'utiliser Vitest pour effectuer nos tests car nous développo
 
 ![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/9c090221-c9c9-455f-bc90-5deaed3bd77e)
 
-Voici le tableau input/output du test 
+### Voici le tableau input/output du test 
 
+![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/92528729/8125f63e-e3d7-4d94-89b2-315582b5fb5a)
 
 ## 4.2 Etudiant 2
 
