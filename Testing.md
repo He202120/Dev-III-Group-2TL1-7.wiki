@@ -53,9 +53,11 @@ INDIVIDUEL
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 Etudiant 1 Charlier Martin
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
+
+J'ai réalisé des tests du côté des administrateurs (managers du club) sur la liste des utilisateurs. Ces tests visent à vérifier que les utilisateurs s'inscrivent correctement et que leurs informations s'affichent conformément aux paramètres saisis. J'ai également effectué une vérification de la modification du profil administrateur. Mon objectif était de m'assurer que les champs permettant d'introduire les nouvelles données sont bien présents dans le document, ainsi que le bouton permettant d'enregistrer les modifications.
 
 _[Lien vers le code de test produit par l'étudiant]_
 
