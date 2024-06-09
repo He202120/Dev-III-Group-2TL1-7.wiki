@@ -31,4 +31,6 @@ Après avoir configuré le ```docker-compose.yml```, nous avons utilisé la comm
 
 ## 3. Automatisation (CI/CD)
 
+## 3.Vidéo présentation Docker
+https://www.youtube.com/watch?v=OGSXP84m2Qw
 
