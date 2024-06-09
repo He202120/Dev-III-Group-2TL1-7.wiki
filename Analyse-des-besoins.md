@@ -47,11 +47,7 @@ Ce site permettra de faciliter le processus de création de composition d'équip
 * Ergonomie minimal.
 * Utilisation facile pour toutes personnes.
 
-## 2.6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
-
-## 2.7. Objectifs long terme de ce projet 
+## 2.6. Objectifs long terme de ce projet 
 
 * rajout potentiel de fonctionnalité si demandé
 * cout 2€ par an pour le nom de domaine .xyz, plus calcule du coup énergétique pour l'hébergement du vps
