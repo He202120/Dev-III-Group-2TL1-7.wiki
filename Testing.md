@@ -38,6 +38,8 @@ INDIVIDUEL
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+Implémentation de Vitest
+
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
 [Idem]
