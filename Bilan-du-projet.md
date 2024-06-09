@@ -4,7 +4,7 @@ https://www.youtube.com/watch?v=xhxfkI9azlc
 # 1. Bilan de la web app réalisée
 
 Le projet est satisfaisant, nous sommes presque arrivé à tout nos objectif:
-* il manque un peu de taylwind_CSS pour l'affichage, 
+* il manque un peu de React bootstrap pour l'affichage, 
 * Un gestionnaire de matériel du club
 * Un moyen de calculer les stats des joueurs
 
