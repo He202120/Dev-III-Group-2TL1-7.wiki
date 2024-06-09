@@ -1,8 +1,7 @@
 # 1. Analyse de la sécurité
 
 ## 1.1 Biens à protéger
-
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
+ 
 - Le code     
 - La DB      
 - le serveur        
@@ -10,9 +9,6 @@
 
 ## 1.2 Risques
 
-[Pour chaque élément, indiquez :  
-  - quelles menaces risquent de l'impacter,
- 
 **1.2.1 Le Code** 
 
 Importance :
@@ -66,6 +62,7 @@ Classez ces menaces en fonction du risque.]
 * Redémarrage de la base de données lorsque le Dockerfile du backend plante.
 * Redirection des données de notre conteneur MongoDB vers notre VPS qui l'héberge. 
 * Création d'un profil avec un mot de passe sécurisé pour l'accès à notre base de données.
+* Mise en place de logs grâce à Docker avec la commande ´docker logs´
 
 1.3.2. au niveau du VPS
 
@@ -88,16 +85,16 @@ pour protéger les données des utilisateurs contre une attaque de type "man-in-
 Pour contrôler si un cookie est envoyé avec les requêtes inter-sites.  
 pour prévenir les attaques de type Cross-Site Request Forgery (CSRF), il est important d'utiliser les directives "Strict" ou "Lax" dans les attributs du cookie.   
 
+**JWT**
+Mise en place des Jwt contenu dans les cookies.
+
+**Requêtes sécurisé**
+Chaque requête `get` est remplacer par des requêtes `post` pour que les requêtes pour que les requêtes ne soit pas écrites en claire.
+De plus, nous ajoutons des vérification qu'on est bien authentifier et qu'on est bien soit Admin, soit Utilisateur. Aussi non on est pas autorisé à accéder au contenu de la requête.
+
 1.3.4. au niveau du code    
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
-
-## 1.4 Suivi de la sécurisation
-
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
-
-## 1.5 Diagramme de flux de données
-
+* Mise en place des codes d'erreur pour éviter l'envoie de données non attendue par des formulaire par exemple. 
 
 # 2. Sécurisation
 
@@ -114,11 +111,11 @@ Nous avons mis en place un système de tokens et de cookies sécurisé,  Nous av
 
 ## 4.1 Contraintes légales
 
-Respect des donnés privées le cryptages des mot de passe dans la DB 
+* Respect des donnés privées avec le cryptages des données sensible dans la DB tel que le  mot de passe.
 
 ## 4.2 Mise en oeuvre de ces contraintes
 
-Utilisation de la librairie bcrypte de npm pour crypter les données pour qu'elle ne soit pas lisible en claire dans la DB
+* Utilisation de la librairie bcrypte de npm pour crypter les données pour qu'elle ne soit pas lisible en claire dans la DB
 
 # 5. Bilan et Limites
 
