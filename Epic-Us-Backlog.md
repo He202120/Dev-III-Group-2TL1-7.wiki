@@ -199,6 +199,51 @@ Pour considérer cet épic comme terminé et pleinement fonctionnel, les critèr
 
 ![image](https://github.com/He202120/Dev-III-Group-2TL1-7/assets/104717728/d4b2591c-01d6-4a9b-9b02-c3d948af08cb)
 
+
+## épic aout 
+
+### Mise en évidence   
+Introduisez un onglet "équipements" dans l’application ; il aura pour but de faire interagir le joueur et le staff en charge du matériel, plus précisément pour répondre aux éléments basiques concernant l’équipement des joueurs ou bien si un joueur désir changer de maillot (n’ai plus en bon état) . Les réponses du club vers les joueurs se feront par mail . 
+
+### Côté joueur   
+On aura un formulaire contenant différents champs pour les divers articles disponibles et un champ tout particulier : une zone de texte dans laquelle les joueurs peuvent faire des demandes spécifiques si ce dont ils ont besoin ne figure pas sur le formulaire.
+Côté administrateur
+On aura un tableau qui affichera les différentes demandes des joueurs avec deux boutons :   
+* Un bouton pour mettre une demande en priorité. Lorsqu’on clique sur ce bouton, la ligne correspondante sera soulignée en vert.   
+* Un bouton pour supprimer la demande si elle a été traitée.   
+ 
+### Epic équipement      
+**Critères d'acceptation :**          
+* Un onglet "équipements"  est visible et accessible dans l'application.
+* Les joueurs peuvent remplir un formulaire pour faire des demandes d'articles.
+* Une zone de texte est disponible pour les demandes spécifiques des joueurs.
+* Les administrateurs peuvent voir un tableau listant toutes les demandes des joueurs.
+* Les administrateurs disposent de deux boutons pour chaque demande :
+* Un bouton pour supprimer une demande une fois qu'elle est traitée   
+
+### Tâches :   
+**Conception UI/UX**   
+* Concevoir l'interface utilisateur pour l'onglet "équipements" côté joueur.
+* Concevoir l'interface utilisateur pour l'onglet " équipements " côté administrateur.
+* Intégrer une zone de texte pour les demandes spécifiques des joueurs.
+
+### Développement côté joueur   
+* Implémenter le formulaire pour les différents articles.
+* Ajouter une zone de texte pour les demandes spécifiques.
+* Valider les données du formulaire.   
+
+![image](https://github.com/user-attachments/assets/e5db0d7b-a408-4be2-ac8f-60f978063124)   
+
+### Développement côté administrateur  
+
+* Implémenter le tableau listant les demandes des joueurs.
+* Ajouter un bouton pour supprimer une demande une fois traitée
+
+**Maquette**  
+![image](https://github.com/user-attachments/assets/c6e95302-14b1-4e59-af44-61db4e0350f0)
+
+
+
 ***
 
 # EPIC-04
