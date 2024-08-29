@@ -20,6 +20,7 @@ https://youtu.be/ac1TakgGTew
 (vidéo par rapport au commit) https://youtu.be/llOk1ljpDbo
 
 ### Wilfried Z.
-https://youtu.be/5pHTmjHoUuE
+https://youtu.be/5pHTmjHoUuE  
+https://youtu.be/-iEFFNWhqUQ (AOUT)
 ### Greg -C K.
 https://www.youtube.com/watch?v=rKCeo4WNg_8
