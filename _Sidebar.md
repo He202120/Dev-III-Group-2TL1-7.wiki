@@ -2,7 +2,7 @@
 
 1. [Sujet et Groupe](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki)
 
-2. 
+2.    
    [2.a Analyse des besoins](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Analyse-des-besoins)
    - [Description du client](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Analyse-des-besoins#Description-du-client)
    - [Description du projet](https://github.com/He202120/Dev-III-Group-2TL1-7/wiki/Analyse-des-besoins#Description-du-projet)
